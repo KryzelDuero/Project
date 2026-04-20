@@ -1,0 +1,73 @@
+<div class="container fade-in">
+  <!-- Welcome Banner -->
+  <div class="banner">
+    <h1 class="banner-title">Welcome Heidelou</h1>
+    <div class="quick-links">
+      <a href="#" class="quick-link">New Notification</a>
+      <a href="#" class="quick-link">Pending Tasks</a>
+      <a href="#" class="quick-link">Active Users</a>
+    </div>
+  </div>
+
+  <!-- Action Buttons -->
+  <div class="button-grid">
+    <button class="action-btn">Add New</button>
+    <button class="action-btn">View Reports</button>
+    <button class="action-btn">Manage Users</button>
+  </div>
+
+  <!-- Recent Activity Table -->
+  <div class="table-container">
+    <div class="table-header">Recent Activity</div>
+    <div style="padding: 1rem;">
+      <h3 style="margin-bottom: 1rem;">Barangay Immunization Chart</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>No.</th>
+            <th>Name of Child</th>
+            <th>Age</th>
+            <th>Sex</th>
+            <th>Vaccine Given</th>
+            <th>Date of Immunization</th>
+            <th>Health Worker</th>
+            <th>Remarks</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (row of chartData; track row.id) {
+            <tr>
+              <td>{{ row.id }}</td>
+              <td>{{ row.name }}</td>
+              <td>{{ row.age }}</td>
+              <td>{{ row.sex }}</td>
+              <td>{{ row.vaccine }}</td>
+              <td>{{ row.date }}</td>
+              <td>{{ row.worker }}</td>
+              <td>{{ row.remarks }}</td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Quick Stats -->
+  <div class="stats-card">
+    <div class="table-header">Quick Stats</div>
+    <div style="padding: 1.5rem;">
+      <p><strong>Barangay:</strong> San Isidro</p>
+      <p><strong>Date:</strong> April 15, 2026</p>
+      <ul class="stats-list">
+        <li>Total Children Registered: <strong>60</strong></li>
+        <li>Children Vaccinated: <strong>55</strong></li>
+        <li>Infants (0–12 months): <strong>30</strong></li>
+        <li>Children (1–5 years): <strong>25</strong></li>
+        <li>Health Workers: <strong>6</strong></li>
+      </ul>
+      <p style="margin-top: 1rem;">
+        <strong>Summary:</strong> 55 children received vaccines during the barangay immunization activity.
+      </p>
+    </div>
+  </div>
+</div>

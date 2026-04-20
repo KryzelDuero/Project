@@ -1,0 +1,73 @@
+.banner {
+  background-color: #006080;
+  border-radius: 4px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.banner-title {
+  color: white;
+  font-size: 3.5rem;
+  margin: 0;
+}
+
+.image-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+  background-color: white;
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+.overview-img {
+  max-width: 100%;
+  height: auto;
+  max-height: 400px;
+}
+
+.section-title {
+  text-align: center;
+  color: var(--accent-blue);
+  text-decoration: underline;
+  font-size: 2rem;
+  margin-bottom: 3rem;
+}
+
+.process-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 0 1rem;
+}
+
+.step-card {
+  background-color: white;
+  border: 1px solid #333;
+  padding: 2rem;
+  flex: 1;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  min-height: 280px;
+}
+
+.icon-circle {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 2px solid #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.arrow {
+  color: #000;
+  flex-shrink: 0;
+}

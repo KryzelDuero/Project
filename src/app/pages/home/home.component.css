@@ -1,0 +1,74 @@
+.banner {
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  margin-bottom: 2rem;
+}
+
+.banner-title {
+  background-color: #006080;
+  color: white;
+  padding: 1.5rem;
+  text-align: center;
+  font-size: 3rem;
+  margin: 0;
+}
+
+.quick-links {
+  display: flex;
+  justify-content: space-around;
+  padding: 1.5rem;
+  background-color: white;
+}
+
+.quick-link {
+  font-size: 1.2rem;
+  text-decoration: underline;
+  color: #333;
+  font-weight: 500;
+}
+
+.button-grid {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  margin-bottom: 2rem;
+}
+
+.action-btn {
+  min-width: 200px;
+  padding: 1.5rem;
+  font-size: 1.2rem;
+  background-color: #95c2f5;
+  color: #333;
+  border: none;
+}
+
+.action-btn:hover {
+  background-color: #7ab0ee;
+}
+
+.table-header {
+  background-color: #e0e0e0;
+  padding: 0.75rem;
+  text-align: center;
+  font-weight: bold;
+  border-bottom: 1px solid #ccc;
+}
+
+.stats-card {
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid #ccc;
+  margin-top: 2rem;
+  max-width: 600px;
+}
+
+.stats-list {
+  margin-top: 1rem;
+  padding-left: 1.5rem;
+  line-height: 1.8;
+}
